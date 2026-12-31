@@ -5,7 +5,7 @@ I build dashboards and automate reports at CME Group.
 My projects explore questions about pricing, demand
 forecasting, and customer retention.
 
-[Connect with me on LinkedIn](www.linkedin.com/in/mia-malkoun-16aa71323)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/mia-malkoun-16aa71323)
 
 ## Selected projects
 
